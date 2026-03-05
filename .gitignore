@@ -1,0 +1,4 @@
+mfe-*/**/node_modules/
+mfe-*/**/dist/
+shell/**/node_modules/
+shell/**/dist/

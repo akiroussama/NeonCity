@@ -1,0 +1,56 @@
+.weather-tower {
+  padding: 16px;
+  height: 100%;
+  transition: background 1s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: 'Courier New', monospace;
+}
+
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: #8b5cf6;
+}
+
+.weather-status { padding: 2px 8px; border: 1px solid currentColor; border-radius: 3px; font-size: 0.7rem; letter-spacing: 0.1em; }
+.weather-status.storm, .weather-status.acid { color: #ff003c; animation: pulse 1s infinite; }
+.weather-status.clear, .weather-status.rainbow { color: #00ff88; }
+.weather-status.rain { color: #4a9eff; }
+
+.weather-icon {
+  font-size: clamp(4.8rem, 7vw, 7rem);
+  text-align: center;
+  line-height: 1;
+  padding: 6px 0 2px;
+  filter: drop-shadow(0 0 14px rgba(139, 92, 246, 0.45));
+}
+
+.weather-gauges { display: flex; flex-direction: column; gap: 8px; }
+
+.gauge { font-size: 0.75rem; }
+.gauge-label { color: #4a5568; margin-bottom: 2px; }
+.gauge-value { font-size: 0.9rem; font-weight: bold; }
+.gauge-bar-track { height: 4px; background: #1a2332; border-radius: 2px; margin-top: 4px; }
+.gauge-bar-fill { height: 4px; border-radius: 2px; transition: width 0.8s ease, background 0.8s ease; }
+
+.simulate-btn {
+  order: -1;
+  flex: 0 0 auto;
+  align-self: flex-end;
+  margin-top: 0;
+  margin-bottom: 4px;
+  padding: 6px;
+  background: transparent;
+  border: 1px dashed #333;
+  color: #4a5568;
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+.simulate-btn:hover { border-color: #8b5cf6; color: #8b5cf6; }
+
+@keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:0.3 } }
